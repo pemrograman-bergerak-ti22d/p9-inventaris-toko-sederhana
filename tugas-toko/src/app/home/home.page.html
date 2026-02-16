@@ -1,0 +1,47 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Toko Kelontong App</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+    <ion-card-content>
+      <h2>Input Barang Baru</h2>
+      
+      <ion-input 
+        label="Nama Barang" 
+        labelPlacement="floating" 
+        fill="outline"
+        placeholder="Contoh: Gula Pasir"
+        [(ngModel)]="inputNama">
+      </ion-input>
+      <br>
+      
+      <ion-input 
+        label="Harga (Rp)" 
+        labelPlacement="floating" 
+        fill="outline"
+        type="number"
+        placeholder="Contoh: 12000"
+        [(ngModel)]="inputHarga">
+      </ion-input>
+      <br>
+
+      <ion-button expand="block" (click)="simpanBarang()">
+        Simpan
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-list>
+    <ion-item *ngFor="let item of listBarang">
+      <ion-label>
+        <h2>{{ item.nama_barang }}</h2>
+        <p>Rp {{ item.harga }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+
+</ion-content>
