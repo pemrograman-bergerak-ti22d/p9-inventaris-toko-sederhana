@@ -19,5 +19,6 @@ Aplikasi ini menghubungkan Ionic (Client) dengan Express.js (Server) untuk menca
 2. **Terminal 2 (Frontend):**
     ```bash
     cd tugas-toko
+    npm install
     ionic serve
     ```
