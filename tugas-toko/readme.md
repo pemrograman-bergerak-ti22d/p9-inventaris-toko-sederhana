@@ -17,5 +17,6 @@ Aplikasi Client untuk input dan view data.
 **Terminal (Frontend):**
    ```bash
    cd tugas-toko
+   npm install
    ionic serve
    ```
